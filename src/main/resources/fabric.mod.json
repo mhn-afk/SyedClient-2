@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "syedclient",
+  "version": "${version}",
+  "name": "Syed Client",
+  "description": "A GUI-first client mod prototype with Client Link and AutoMiner panels.",
+  "authors": ["Syed"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.syedclient.SyedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
